@@ -1,0 +1,31 @@
+{
+  "google_rating": "4.5/5",
+  "total_reviews": "50+",
+  "platform": "Google",
+  "reviews": [
+    {
+      "author": "Customer Review",
+      "rating": 5,
+      "text": "The eggdrop is phenomenal, recommended! The breakfast was delicious!",
+      "date": "2024"
+    },
+    {
+      "author": "Google Reviewer",
+      "rating": 5,
+      "text": "The big milk coffee was great. The café boasts a warm and inviting atmosphere, perfect for relaxation or work.",
+      "date": "2024"
+    },
+    {
+      "author": "Verified Customer",
+      "rating": 5,
+      "text": "Coffee Lories offers nicely cooked eggs benedict and cheddar sandwiches. The staff is very accommodating and the cozy atmosphere allows you to relax.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Foodie",
+      "rating": 4,
+      "text": "Tasty food at reasonable prices. The cappuccino and latte are delicious. Clean and calm environment.",
+      "date": "2024"
+    }
+  ]
+}

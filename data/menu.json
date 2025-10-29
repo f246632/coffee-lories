@@ -1,0 +1,103 @@
+{
+  "categories": [
+    {
+      "name": "Breakfast & Brunch",
+      "items": [
+        {
+          "name": "Egg Drop",
+          "description": "Our signature egg drop dish - phenomenal and highly recommended!",
+          "price": "€9.50",
+          "popular": true
+        },
+        {
+          "name": "Eggs Benedict",
+          "description": "Perfectly cooked eggs benedict with hollandaise sauce",
+          "price": "€11.00",
+          "popular": true
+        },
+        {
+          "name": "Cheddar Sandwich",
+          "description": "Delicious sandwich with premium cheddar cheese",
+          "price": "€8.50"
+        },
+        {
+          "name": "Bacon & Eggs",
+          "description": "Classic breakfast with crispy bacon and eggs your way",
+          "price": "€10.00"
+        },
+        {
+          "name": "Bagel",
+          "description": "Fresh bagel with cream cheese and toppings",
+          "price": "€7.00"
+        },
+        {
+          "name": "Brioche",
+          "description": "Sweet and buttery brioche pastry",
+          "price": "€6.50"
+        },
+        {
+          "name": "Berliner",
+          "description": "Traditional Berlin pastry filled with jam",
+          "price": "€4.50"
+        }
+      ]
+    },
+    {
+      "name": "Coffee & Beverages",
+      "items": [
+        {
+          "name": "Cappuccino",
+          "description": "Classic cappuccino with perfectly steamed milk",
+          "price": "€4.00",
+          "popular": true
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth and creamy latte",
+          "price": "€4.20"
+        },
+        {
+          "name": "Big Milk Coffee",
+          "description": "Large coffee with milk - customer favorite",
+          "price": "€4.80",
+          "popular": true
+        },
+        {
+          "name": "Espresso",
+          "description": "Strong and aromatic espresso shot",
+          "price": "€3.00"
+        },
+        {
+          "name": "Smoothies",
+          "description": "Fresh fruit smoothies, various flavors",
+          "price": "€6.50"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Wide variety of premium teas",
+          "price": "€3.50"
+        }
+      ]
+    },
+    {
+      "name": "Lunch",
+      "items": [
+        {
+          "name": "Bowls",
+          "description": "Healthy and delicious bowl selections",
+          "price": "€12.00"
+        },
+        {
+          "name": "Pasta",
+          "description": "Fresh pasta dishes with various sauces",
+          "price": "€13.50"
+        },
+        {
+          "name": "Desserts",
+          "description": "Homemade desserts and sweet treats",
+          "price": "€5.50"
+        }
+      ]
+    }
+  ]
+}

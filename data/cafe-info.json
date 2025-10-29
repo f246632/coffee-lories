@@ -1,0 +1,51 @@
+{
+  "name": "Coffee Lories",
+  "category": "Coffeeshop & Cafe",
+  "description": "A cozy Berlin cafe in Niederschöneweide serving exceptional coffee, delicious breakfast, and brunch in a warm and inviting atmosphere.",
+  "tagline": "Your Perfect Coffee Break in Berlin",
+  "address": {
+    "street": "Fennstraße 24",
+    "city": "Berlin",
+    "postal": "12439",
+    "district": "Niederschöneweide",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "+49 30 XXXXXXXX",
+    "email": "info@loriesberlin.de",
+    "website": "https://www.loriesberlin.de"
+  },
+  "hours": {
+    "monday": "08:00 - 15:00",
+    "tuesday": "08:00 - 15:00",
+    "wednesday": "08:00 - 15:00",
+    "thursday": "08:00 - 15:00",
+    "friday": "08:00 - 15:00",
+    "saturday": "Closed",
+    "sunday": "Closed"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/coffeelories/",
+    "facebook": "https://www.facebook.com/coffeelories/"
+  },
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück & Brunch",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop",
+    "Cozy Atmosphere",
+    "Free WiFi",
+    "Outdoor Seating"
+  ],
+  "specialties": [
+    "Signature Egg Drop",
+    "Eggs Benedict",
+    "Artisan Coffee",
+    "Homemade Pastries"
+  ],
+  "delivery": {
+    "uber_eats": true,
+    "lieferando": true
+  }
+}
